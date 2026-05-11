@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>胃 - 人體器官介紹</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="quiz.js"></script>
+</head>
+<body>
+    <header>
+        <h1>胃</h1>
+        <a href="index.html">回到首頁</a>
+    </header>
+    <main>
+        <section>
+            <h2>功能介紹</h2>
+            <p>胃負責儲存和消化食物。它分泌胃酸和酶來分解食物，並將其轉化為營養物質供身體吸收。</p>
+        </section>
+        <section>
+            <h2>位置</h2>
+            <p>胃位於腹腔左上側，食道下方。</p>
+        </section>
+        <section>
+            <h2>小知識</h2>
+            <ul>
+                <li>胃的容量約1.5升。</li>
+                <li>胃壁有強酸，能殺死細菌。</li>
+                <li>胃每2-3小時排空一次。</li>
+            </ul>
+        </section>
+        <section class="quiz">
+            <h2>小測驗</h2>
+            <p>1. 胃的主要功能是什麼？</p>
+            <input type="radio" name="q1" value="a"> a) 泵送血液<br>
+            <input type="radio" name="q1" value="b"> b) 儲存和消化食物<br>
+            <input type="radio" name="q1" value="c"> c) 過濾血液<br>
+            <button onclick="checkAnswer('q1', 'b')">檢查答案</button>
+            <p id="q1-result"></p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 人體器官網頁</p>
+    </footer>
+</body>
+</html>

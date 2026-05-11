@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>肺臟 - 人體器官介紹</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="quiz.js"></script>
+</head>
+<body>
+    <header>
+        <h1>肺臟</h1>
+        <a href="index.html">回到首頁</a>
+    </header>
+    <main>
+        <section>
+            <h2>功能介紹</h2>
+            <p>肺臟負責呼吸，吸入氧氣並排出二氧化碳。它們將氧氣輸送到血液中，並幫助維持體內的酸鹼平衡。</p>
+        </section>
+        <section>
+            <h2>位置</h2>
+            <p>肺臟位於胸腔內，左右各一，包圍著心臟。</p>
+        </section>
+        <section>
+            <h2>小知識</h2>
+            <ul>
+                <li>肺臟的表面積相當於一個網球場。</li>
+                <li>成人每分鐘呼吸約12-20次。</li>
+                <li>肺臟有數億個小氣囊，稱為肺泡。</li>
+            </ul>
+        </section>
+        <section class="quiz">
+            <h2>小測驗</h2>
+            <p>1. 肺臟的主要功能是什麼？</p>
+            <input type="radio" name="q1" value="a"> a) 泵送血液<br>
+            <input type="radio" name="q1" value="b"> b) 呼吸和交換氣體<br>
+            <input type="radio" name="q1" value="c"> c) 消化食物<br>
+            <button onclick="checkAnswer('q1', 'b')">檢查答案</button>
+            <p id="q1-result"></p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 人體器官網頁</p>
+    </footer>
+</body>
+</html>

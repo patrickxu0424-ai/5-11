@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>肝臟 - 人體器官介紹</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="quiz.js"></script>
+</head>
+<body>
+    <header>
+        <h1>肝臟</h1>
+        <a href="index.html">回到首頁</a>
+    </header>
+    <main>
+        <section>
+            <h2>功能介紹</h2>
+            <p>肝臟是人體最大的內臟器官，負責解毒、代謝營養物質、產生膽汁，並儲存能量。它還參與免疫功能和血液凝固。</p>
+        </section>
+        <section>
+            <h2>位置</h2>
+            <p>肝臟位於腹腔右上側，肋骨下。</p>
+        </section>
+        <section>
+            <h2>小知識</h2>
+            <ul>
+                <li>肝臟可以再生，即使切除70%也能恢復。</li>
+                <li>肝臟每天產生約1升膽汁。</li>
+                <li>肝臟是唯一能再生的人體器官。</li>
+            </ul>
+        </section>
+        <section class="quiz">
+            <h2>小測驗</h2>
+            <p>1. 肝臟的主要功能之一是什麼？</p>
+            <input type="radio" name="q1" value="a"> a) 泵送血液<br>
+            <input type="radio" name="q1" value="b"> b) 解毒和代謝<br>
+            <input type="radio" name="q1" value="c"> c) 呼吸<br>
+            <button onclick="checkAnswer('q1', 'b')">檢查答案</button>
+            <p id="q1-result"></p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 人體器官網頁</p>
+    </footer>
+</body>
+</html>

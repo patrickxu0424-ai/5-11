@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>心臟 - 人體器官介紹</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="quiz.js"></script>
+</head>
+<body>
+    <header>
+        <h1>心臟</h1>
+        <a href="index.html">回到首頁</a>
+    </header>
+    <main>
+        <section>
+            <h2>功能介紹</h2>
+            <p>心臟是人體的泵送器官，負責將血液輸送到全身各處。它通過收縮和舒張來維持血液循環，供應氧氣和營養物質，並移除廢物。</p>
+        </section>
+        <section>
+            <h2>位置</h2>
+            <p>心臟位於胸腔中央，肺臟之間，大約在胸骨後方。</p>
+        </section>
+        <section>
+            <h2>小知識</h2>
+            <ul>
+                <li>心臟每分鐘跳動約70-80次，一天約10萬次。</li>
+                <li>心臟的大小約一個拳頭。</li>
+                <li>心臟有四個腔室：兩個心房和兩個心室。</li>
+            </ul>
+        </section>
+        <section class="quiz">
+            <h2>小測驗</h2>
+            <p>1. 心臟的主要功能是什麼？</p>
+            <input type="radio" name="q1" value="a"> a) 消化食物<br>
+            <input type="radio" name="q1" value="b"> b) 泵送血液<br>
+            <input type="radio" name="q1" value="c"> c) 過濾血液<br>
+            <button onclick="checkAnswer('q1', 'b')">檢查答案</button>
+            <p id="q1-result"></p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 人體器官網頁</p>
+    </footer>
+</body>
+</html>

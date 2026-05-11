@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>腎臟 - 人體器官介紹</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="quiz.js"></script>
+</head>
+<body>
+    <header>
+        <h1>腎臟</h1>
+        <a href="index.html">回到首頁</a>
+    </header>
+    <main>
+        <section>
+            <h2>功能介紹</h2>
+            <p>腎臟負責過濾血液，移除廢物和多餘的水分，形成尿液。它們還調節血壓、維持電解質平衡，並產生紅血球生成素。</p>
+        </section>
+        <section>
+            <h2>位置</h2>
+            <p>腎臟位於腹腔後側，脊柱兩側。</p>
+        </section>
+        <section>
+            <h2>小知識</h2>
+            <ul>
+                <li>每個腎臟有約100萬個腎小球。</li>
+                <li>腎臟每天過濾約180升血液。</li>
+                <li>人體有兩個腎臟，但一個就能維持生命。</li>
+            </ul>
+        </section>
+        <section class="quiz">
+            <h2>小測驗</h2>
+            <p>1. 腎臟的主要功能是什麼？</p>
+            <input type="radio" name="q1" value="a"> a) 過濾血液和形成尿液<br>
+            <input type="radio" name="q1" value="b"> b) 泵送血液<br>
+            <input type="radio" name="q1" value="c"> c) 消化食物<br>
+            <button onclick="checkAnswer('q1', 'a')">檢查答案</button>
+            <p id="q1-result"></p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 人體器官網頁</p>
+    </footer>
+</body>
+</html>
